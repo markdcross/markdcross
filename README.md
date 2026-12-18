@@ -6,7 +6,7 @@
 
 🧘 Let's start off on the right foot with some words of affirmation from our friends at [affirmations.dev](https://www.affirmations.dev/):
 
-**_🌟It'll feel magical when it's working🌟_**
+**_🌟You'll find a way🌟_**
 
 Check back at the top of the hour for a new affirmation!
 
